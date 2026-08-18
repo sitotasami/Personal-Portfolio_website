@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Sitota Samuel — aspiring web developer and computer science student.">
+  <title>Sitota Samuel | Web Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer">
+  <link rel="stylesheet" href="port.css?v=20260818-finished">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Sitota Samuel home">Gift<span>.dev</span></a>
+    <button class="menu-toggle" type="button" aria-label="Open navigation" aria-controls="site-nav" aria-expanded="false">
+      <i class="fa-solid fa-bars" aria-hidden="true"></i>
+    </button>
+    <nav id="site-nav" aria-label="Primary navigation">
+      <a class="active" href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <section id="home" class="hero" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow"><span aria-hidden="true"></span> Available to learn &amp; collaborate</p>
+        <p class="intro">Hi, I’m <strong>Gift</strong></p>
+        <h1 id="hero-title">Building thoughtful<br><em>web experiences.</em></h1>
+        <p class="hero-description">I’m Sitota Samuel, a computer science student developing accessible, responsive websites that turn ideas into useful digital experiences.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#contact">Let’s work together <i class="fa-solid fa-arrow-down" aria-hidden="true"></i></a>
+          <a class="button button-ghost" href="https://github.com/sitotasami" target="_blank" rel="noreferrer">View GitHub <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="portrait-frame"><img src="best.png" width="996" height="999" alt="Portrait of Sitota Samuel"></div>
+        <p class="visual-note">Based in Ethiopia<br><span>Learning in public</span></p>
+      </div>
+    </section>
+
+    <section id="about" class="about section" aria-labelledby="about-title">
+      <div class="about-image"><img src="image.png" width="853" height="1280" loading="lazy" alt="Sitota Samuel standing outdoors"></div>
+      <div class="about-copy">
+        <p class="section-kicker">01 / About me</p>
+        <h2 id="about-title">Turning curiosity into <em>clear, useful work.</em></h2>
+        <p>I’m a passionate computer science student with a growing focus on web development. I enjoy taking an idea from its first sketch to an interactive, user-friendly website.</p>
+        <p>I’m continuously learning, open to feedback, and motivated by projects that solve real problems. My goal is to grow into a thoughtful professional developer and contribute to work that makes a difference.</p>
+        <a class="text-link" href="#contact">Start a conversation <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+      </div>
+    </section>
+
+    <section id="skills" class="skills section" aria-labelledby="skills-title">
+      <div class="section-heading">
+        <div><p class="section-kicker">02 / Skills &amp; projects</p><h2 id="skills-title">The tools I’m <em>growing with.</em></h2></div>
+        <p>Focused on strong foundations, clear interfaces, and steady progress.</p>
+      </div>
+      <div class="skills-grid">
+        <article class="info-card"><p class="card-index">01</p><h3>Tech stack</h3><ul class="tag-list"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>UI / UX design</li></ul></article>
+        <article class="info-card"><p class="card-index">02</p><h3>Selected work</h3><a class="project-link" href="https://github.com/sitotasami" target="_blank" rel="noreferrer"><span>Personal portfolio</span><i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a><a class="project-link" href="https://github.com/sitotasami" target="_blank" rel="noreferrer"><span>Internship portal</span><i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a></article>
+      </div>
+    </section>
+
+    <section id="contact" class="contact section" aria-labelledby="contact-title">
+      <div class="contact-image"><img src="gifimage.jpg" width="853" height="1280" loading="lazy" alt="Sitota Samuel smiling"></div>
+      <div class="contact-copy"><p class="section-kicker">03 / Contact</p><h2 id="contact-title">Have an idea?<br><em>Let’s talk.</em></h2><p>Send a message and I’ll get back to you by email.</p>
+        <form id="contact-form" novalidate>
+          <div id="form-summary" class="form-summary" tabindex="-1" role="alert" hidden></div>
+          <div class="field"><label for="email">Your email <span aria-hidden="true">*</span></label><input id="email" name="email" type="email" autocomplete="email" required aria-describedby="email-error" placeholder="you@example.com"><p id="email-error" class="field-error"></p></div>
+          <div class="field"><label for="message">Your message <span aria-hidden="true">*</span></label><textarea id="message" name="message" rows="5" required aria-describedby="message-help message-error" placeholder="Tell me a little about your idea..."></textarea><p id="message-help" class="field-help">A few sentences are perfect.</p><p id="message-error" class="field-error"></p></div>
+          <button class="button button-primary" type="submit">Send message <i class="fa-solid fa-paper-plane" aria-hidden="true"></i></button>
+          <p id="form-status" class="form-status" aria-live="polite"></p>
+        </form>
+        <div class="social-links" aria-label="Social links"><a href="https://github.com/sitotasami" target="_blank" rel="noreferrer" aria-label="GitHub profile"><i class="fa-brands fa-github" aria-hidden="true"></i></a><a href="https://t.me/Ylozagift" target="_blank" rel="noreferrer" aria-label="Telegram"><i class="fa-brands fa-telegram" aria-hidden="true"></i></a><a href="https://instagram.com/sitota.11" target="_blank" rel="noreferrer" aria-label="Instagram"><i class="fa-brands fa-instagram" aria-hidden="true"></i></a><a href="mailto:sitotasamuel21@gmail.com" aria-label="Email Sitota Samuel"><i class="fa-solid fa-envelope" aria-hidden="true"></i></a></div>
+      </div>
+    </section>
+  </main>
+  <footer><p>© 2026 Sitota Samuel</p><a href="#home">Back to top <i class="fa-solid fa-arrow-up" aria-hidden="true"></i></a></footer>
+  <script>
+    const toggle = document.querySelector('.menu-toggle'); const nav = document.querySelector('#site-nav');
+    toggle.addEventListener('click', () => { const open = toggle.getAttribute('aria-expanded') === 'true'; toggle.setAttribute('aria-expanded', String(!open)); toggle.setAttribute('aria-label', open ? 'Open navigation' : 'Close navigation'); nav.classList.toggle('open', !open); });
+    nav.querySelectorAll('a').forEach(link => link.addEventListener('click', () => { nav.classList.remove('open'); toggle.setAttribute('aria-expanded', 'false'); toggle.setAttribute('aria-label', 'Open navigation'); }));
+    const form = document.querySelector('#contact-form'); const summary = document.querySelector('#form-summary'); const status = document.querySelector('#form-status');
+    form.addEventListener('submit', event => { event.preventDefault(); const email = form.elements.email; const message = form.elements.message; const errors = []; const setError = (field, text) => { document.querySelector(`#${field.id}-error`).textContent = text; field.setAttribute('aria-invalid', Boolean(text)); if (text) errors.push(text); }; setError(email, email.validity.valid ? '' : 'Enter a valid email address.'); setError(message, message.value.trim() ? '' : 'Please add a short message.'); if (errors.length) { summary.textContent = `Please fix ${errors.length === 1 ? 'the highlighted field' : 'the highlighted fields'} before sending.`; summary.hidden = false; summary.focus(); return; } summary.hidden = true; status.textContent = 'Thanks — your email app will open so you can send your message.'; window.location.href = `mailto:sitotasamuel21@gmail.com?subject=${encodeURIComponent('Portfolio enquiry from ' + email.value)}&body=${encodeURIComponent(message.value)}`; form.reset(); });
+  </script>
+</body>
+</html>
